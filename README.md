@@ -1,5 +1,7 @@
 # Disproof of Erdős Problem #574 in Lean 4
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-23-000156.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000156)
+
 A complete formal disproof in Lean 4 of **Erdős Problem #574**, which conjectured that for every integer *k* ≥ 2, the extremal edge count ex(*n*; {*C*₂ₖ₋₁, *C*₂ₖ}) for simple graphs on *n* vertices forbidding both cycle lengths 2*k* − 1 and 2*k* satisfies:
 
 > **ex(*n*; {*C*₂ₖ₋₁, *C*₂ₖ}) = (1 + *o*(1)) (*n* / 2)^(1 + 1/*k*)**
@@ -20,7 +22,7 @@ This refutes the conjectured asymptotic formula.
 
 ## Palomar Registry Submission
 
-This formalization is packaged for verification and registration on the Palomar Registry via the submission form: `https://submit.palomar-registry.org/`
+Registered as **`PALOMAR-2026-12-23-000156`** (`version 1`) on the [Palomar Registry](https://palomar-registry.org), verified via the submission form: `https://submit.palomar-registry.org/`
 
 ## References
 

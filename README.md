@@ -23,7 +23,7 @@ This refutes the conjectured asymptotic formula.
 
 ## Palomar Registry Submission
 
-Registered as **`PALOMAR-2026-12-23-000156`** (`version 1`) on the [Palomar Registry](https:// + palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000156&version=1), verified via the submission form: `https://` + `submit.palomar-registry.org/`
+Registered as **`PALOMAR-2026-12-23-000156`** (`version 1`) on the Palomar Registry (`https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000156&version=1`), verified via the submission form: `https://submit.palomar-registry.org/`
 
 ## Citation
 

@@ -1,6 +1,7 @@
 # Disproof of Erdős Problem #574 in Lean 4
 
 [![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-23-000156.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000156)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25568922.svg)](https://doi.org/10.5281/zenodo.25568922)
 
 A complete formal disproof in Lean 4 of **Erdős Problem #574**, which conjectured that for every integer *k* ≥ 2, the extremal edge count ex(*n*; {*C*₂ₖ₋₁, *C*₂ₖ}) for simple graphs on *n* vertices forbidding both cycle lengths 2*k* − 1 and 2*k* satisfies:
 
@@ -22,7 +23,23 @@ This refutes the conjectured asymptotic formula.
 
 ## Palomar Registry Submission
 
-Registered as **`PALOMAR-2026-12-23-000156`** (`version 1`) on the [Palomar Registry](https://palomar-registry.org), verified via the submission form: `https://submit.palomar-registry.org/`
+Registered as **`PALOMAR-2026-12-23-000156`** (`version 1`) on the [Palomar Registry](https:// + palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000156&version=1), verified via the submission form: `https://` + `submit.palomar-registry.org/`
+
+## Citation
+
+If you reference this formalization, please cite:
+
+> Rafif Abiyu Nofliza (2026). *Disproof of Erdős Problem #574 in Lean 4* (Version v1.0.0) [Computer software]. Zenodo. DOI: `10.5281/zenodo.25568922`. Palomar Registry ID: `PALOMAR-2026-12-23-000156`.
+
+    @software{nofliza_2026_erdos574_lean4,
+      author       = {Nofliza, Rafif Abiyu},
+      title        = {{Disproof of Erd\(\H{o}\)s Problem \#574 in Lean 4}},
+      year         = 2026,
+      publisher    = {Zenodo},
+      version      = {v1.0.0},
+      doi          = {10.5281/zenodo.25568922},
+      note         = {Palomar Registry ID: PALOMAR-2026-12-23-000156}
+    }
 
 ## References
 
